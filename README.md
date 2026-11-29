@@ -1,10 +1,13 @@
 # COMPET
 
-Projeto acadêmico de desenvolvimento web, orientado pelo professor Danilo, do IFPB — Campus Campina Grande. O objetivo é criar uma plataforma para incentivar a adoção e a doação responsável de animais.
+Projeto acadêmico de desenvolvimento web, orientado pelo professor Danilo, do IFPB — Campus Campina Grande. O objetivo é criar uma plataforma para incentivar a adoção e a doação responsável de animais. Site feito por
+## Kaiky Santos
+## Johann Barros
+## Samara Socorro
 
 ## Estado atual
 
-O projeto está em desenvolvimento. A interface usa HTML, CSS e JavaScript. O back-end e a integração com MySQL ainda serão implementados por etapas.
+O projeto é apenas um protótipo e é fictício. A interface usa HTML, CSS, JavaScript e bootstrap
 
 ## Organização atual
 
@@ -16,15 +19,4 @@ O projeto está em desenvolvimento. A interface usa HTML, CSS e JavaScript. O ba
 - `backend/`: planejamento futuro da API em Node.js e Express.
 - `database/`: documentação e futuros scripts SQL do MySQL.
 - `docs/`: documentação técnica e acadêmica.
-
-## Próximas etapas
-
-1. Finalizar e testar as páginas existentes.
-2. Definir os requisitos e o modelo do banco de dados.
-3. Criar a API usando Node.js e Express.
-4. Integrar a API ao MySQL.
-5. Testar e documentar as funcionalidades.
-
-## Segurança
-
-Não publique senhas, tokens ou credenciais no repositório. Configurações locais devem ficar em um arquivo `.env`, ignorado pelo Git. Use `.env.example` apenas como modelo sem segredos reais.
+ ## LINK: https://johannbarros-ux.github.io/COMPET/index.html
