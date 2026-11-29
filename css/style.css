@@ -30,6 +30,7 @@ main { flex: 1; }
 h1, h2, h3 {
     color: var(--roxo);
     font-family: Arial, sans-serif;
+    font-weight: bold;
     line-height: 1.2;
 }
 p { margin-bottom: 12px; }
