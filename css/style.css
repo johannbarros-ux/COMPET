@@ -231,6 +231,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     font-weight: bold;
 }
 
+.aviso-ficticio {
+    width: 90%;
+    max-width: 1080px;
+    margin: 0 auto 32px;
+    padding: 14px 18px;
+    border-left: 6px solid var(--amarelo);
+    background: #7a1717;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+}
+
 /* 4. Formulários */
 .sp-form-layout {
     display: grid;
@@ -259,6 +271,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 14px;
+}
+.sp-form .grupo-campos {
+    min-width: 0;
+    margin: 16px 0;
+    padding: 18px;
+    border: 1px solid var(--linha);
+}
+.sp-form .grupo-campos legend {
+    grid-column: 1 / -1;
+    padding: 0 8px;
+    color: var(--roxo);
+    font-weight: bold;
 }
 .sp-form .campo {
     display: flex;

@@ -4,6 +4,12 @@
 const formularioCadastro = document.getElementById("formCadastro");
 
 if (formularioCadastro) {
+    const nascimento = document.getElementById("nascimento");
+    const hoje = new Date();
+    nascimento.max = hoje.getFullYear() + "-" +
+        String(hoje.getMonth() + 1).padStart(2, "0") + "-" +
+        String(hoje.getDate()).padStart(2, "0");
+
     formularioCadastro.addEventListener("submit", function (evento) {
         evento.preventDefault();
 
@@ -14,7 +20,6 @@ if (formularioCadastro) {
 
         const senha = document.getElementById("senha");
         const confirmarSenha = document.getElementById("confirmar");
-        const nascimento = document.getElementById("nascimento");
         const mensagem = document.getElementById("mensagemCadastro");
 
         mensagem.className = "mensagem-formulario";
