@@ -5,6 +5,12 @@ Projeto acadêmico de desenvolvimento web, orientado pelo professor Danilo, do I
 ## Johann Barros
 ## Samara Socorro
 
+
+
+
+
+
+
 ## Estado atual
 
 O projeto é apenas um protótipo e é fictício. A interface usa HTML, CSS, JavaScript e bootstrap
@@ -16,7 +22,7 @@ O projeto é apenas um protótipo e é fictício. A interface usa HTML, CSS, Jav
 - `js/`: JavaScript do front-end.
 - `paginas/`: páginas do site.
 - `imagens/`: imagens utilizadas no site.
-- `backend/`: planejamento futuro da API em Node.js e Express.
-- `database/`: documentação e futuros scripts SQL do MySQL.
+- `Informações do prjeto/`: manifesto de web
+- `mysql/`: parte do banco de dados
 - `docs/`: documentação técnica e acadêmica.
  ## LINK: https://johannbarros-ux.github.io/COMPET/index.html
