@@ -27,7 +27,11 @@ body {
 }
 
 main { flex: 1; }
-h1, h2, h3 { color: var(--roxo); line-height: 1.2; }
+h1, h2, h3 {
+    color: var(--roxo);
+    font-family: Arial, sans-serif;
+    line-height: 1.2;
+}
 p { margin-bottom: 12px; }
 a { color: var(--roxo); }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
@@ -125,7 +129,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     max-width: 900px;
     margin-bottom: 18px;
     font-size: clamp(2.5rem, 6vw, 4.8rem);
-    font-family: Arial, sans-serif;
     letter-spacing: -2px;
 }
 .sp-hero h1 em { font-style: normal; background: var(--amarelo); }
