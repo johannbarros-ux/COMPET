@@ -130,6 +130,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     max-width: 900px;
     margin-bottom: 18px;
     font-size: clamp(2.5rem, 6vw, 4.8rem);
+    font-weight: 700;
     letter-spacing: -2px;
 }
 .sp-hero h1 em { font-style: normal; background: var(--amarelo); }
