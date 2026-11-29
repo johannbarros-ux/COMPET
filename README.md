@@ -30,3 +30,4 @@ O site também está publicado em: https://johannbarros-ux.github.io/COMPET/inde
 - `js/`: interações e validação demonstrativa dos formulários.
 - `imagens/`: imagens usadas nas páginas.
 - `mysql/` e `docs/`: arquivos e documentação do trabalho.
+- 'informações do projeto/': informações do projeto e o manifesto.
