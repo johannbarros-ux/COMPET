@@ -72,11 +72,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .marca-simbolo {
     display: grid;
     place-items: center;
-    width: 35px;
-    height: 35px;
-    border: 2px solid var(--roxo);
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
-    background: var(--amarelo);
+    background: var(--creme) url("../imagens/compet-icone.jpg") center -5px / 75px 75px no-repeat;
 }
 
 .site-nav nav, .footer-links {
@@ -309,7 +308,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .footer-brand { max-width: 400px; }
 .footer-brand p { margin-top: 12px; color: #eee7fb; }
 .site-footer .marca { color: var(--creme); }
-.site-footer .marca-simbolo { border-color: var(--creme); }
 .footer-links { justify-content: flex-end; }
 .footer-links a { color: var(--creme); font-weight: bold; }
 .footer-bottom {
