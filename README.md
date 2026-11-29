@@ -1,28 +1,32 @@
 # COMPET
 
-Projeto acadêmico de desenvolvimento web, orientado pelo professor Danilo, do IFPB — Campus Campina Grande. O objetivo é criar uma plataforma para incentivar a adoção e a doação responsável de animais. Site feito por
-## Kaiky Santos
-## Johann Barros
-## Samara Socorro
+Trabalho acadêmico demonstrativo sobre adoção responsável e cuidado com os animais, desenvolvido para o Projeto Final da disciplina **Desenvolvimento de Aplicações Web I**, no IFPB — Campus Campina Grande.
 
+## Equipe
 
+- Kaiky Santos
+- Johann Barros
+- Samara Socorro
 
+**Professor:** Danilo
 
+## Sobre o projeto
 
+O COMPET é um protótipo fictício, não uma plataforma real de adoção ou uma organização que recebe doações. O site apresenta páginas sobre o projeto, adoção, cadastro de animais, doações e formas de apoiar a causa.
 
+As páginas usam HTML, CSS, JavaScript e Bootstrap. A listagem de animais e os favoritos ficam salvos somente no navegador atual. Os formulários demonstram a interface e a validação, mas não criam contas, enviam dados a uma equipe nem realizam adoções ou doações reais.
 
-## Estado atual
+## Como visualizar
 
-O projeto é apenas um protótipo e é fictício. A interface usa HTML, CSS, JavaScript e bootstrap
+Abra `index.html` em um navegador. A página de adoção precisa de conexão com a internet para carregar o Bootstrap.
 
-## Organização atual
+O site também está publicado em: https://johannbarros-ux.github.io/COMPET/index.html
+
+## Organização dos arquivos
 
 - `index.html`: página inicial.
-- `css/`: estilos.
-- `js/`: JavaScript do front-end.
-- `paginas/`: páginas do site.
-- `imagens/`: imagens utilizadas no site.
-- `Informações do prjeto/`: manifesto de web
-- `mysql/`: parte do banco de dados
-- `docs/`: documentação técnica e acadêmica.
- ## LINK: https://johannbarros-ux.github.io/COMPET/index.html
+- `paginas/`: demais páginas do site.
+- `css/`: estilos próprios.
+- `js/`: interações e validação demonstrativa dos formulários.
+- `imagens/`: imagens usadas nas páginas.
+- `mysql/` e `docs/`: arquivos e documentação do trabalho.

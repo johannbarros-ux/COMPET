@@ -87,7 +87,8 @@
                     <p>
                         Os campos marcados com * são obrigatórios.
                     </p>
-                    <div class="campos">
+                    <fieldset class="campos grupo-campos">
+                        <legend>Dados do animal e do responsável</legend>
                         <div class="campo">
                             <label for="nome-animal">
                                 Nome do animal *
@@ -136,7 +137,7 @@
                             <label for="idade">
                                 Idade aproximada *
                             </label>
-                            <input id="idade" name="idade" required maxlength="50" placeholder="Ex.: 3 meses ou 2 anos">
+                            <input id="idade" name="idade" required minlength="1" maxlength="50" placeholder="Ex.: 3 meses ou 2 anos">
                         </div>
                         <div class="campo">
                             <label for="porte">
@@ -252,7 +253,7 @@
                             <label for="contato">
                                 Telefone / WhatsApp *
                             </label>
-                            <input type="tel" id="contato" name="contato" required maxlength="20" placeholder="(83) 99999-9999">
+                            <input type="tel" id="contato" name="contato" required maxlength="20" pattern="\(?[0-9]{2}\)? ?9?[0-9]{4,5}-?[0-9]{4}" title="Informe um telefone com DDD, por exemplo: (83) 99999-9999." placeholder="(83) 99999-9999">
                         </div>
                         <div class="campo">
                             <label for="cidade">
@@ -291,7 +292,7 @@
                                 </option>
                             </select>
                         </div>
-                    </div>
+                    </fieldset>
                     <p id="mensagemAnimal" class="mensagem-formulario" role="status" aria-live="polite" aria-atomic="true">
                     </p>
                     <div class="aviso">
@@ -304,6 +305,9 @@
                         Limpar formulário
                     </button>
                 </form>
+            </div>
+            <div class="aviso-ficticio" role="note">
+                Isso é um projeto fictício
             </div>
         </main>
         <footer class="site-footer">
