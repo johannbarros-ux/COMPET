@@ -9,7 +9,18 @@
 
 .hero { padding: 70px 0; border-bottom: 1px solid var(--linha); }
 .hero-layout {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: 48px;
+}
+.hero-photo { margin: 0; }
+.hero-photo img {
     display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid var(--roxo);
+    box-shadow: 8px 8px 0 var(--amarelo);
 }
 .kicker {
     display: block;
@@ -69,6 +80,24 @@
 .section-heading p, .manifesto-detail p, .adoption-quote p,
 .adoption-aside p, .step p, .care-title p, .care-item p,
 .join-inner p { line-height: 1.8; }
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+.photo-card {
+    min-width: 0;
+    margin: 0;
+    border: 1px solid var(--linha);
+    background: white;
+}
+.photo-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
 
 .manifesto, .adoption-feature {
     display: grid;
@@ -132,12 +161,15 @@
 
 /* Ajustes para celular */
 @media (max-width: 800px) {
+    .hero-layout { grid-template-columns: 1fr .8fr; gap: 28px; }
     .care-layout { grid-template-columns: 1fr; }
     .section-heading { grid-template-columns: 1fr; gap: 12px; }
     .join-inner { align-items: flex-start; flex-direction: column; }
+    .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) {
     .hero { padding: 45px 0; }
+    .hero-layout { grid-template-columns: 1fr; gap: 32px; }
     .hero-actions { flex-direction: column; }
     .cta { text-align: center; }
     .manifesto, .adoption-feature, .steps { grid-template-columns: 1fr; }
